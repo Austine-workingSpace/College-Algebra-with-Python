@@ -246,5 +246,5 @@ q. Quit
             print(f"Error: {err}")
 
 
-# Uncomment below to run the interactive menu in Colab:
-# run_graphing_calculator()
+if __name__ == "__main__":
+    run_graphing_calculator()

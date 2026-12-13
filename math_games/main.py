@@ -247,5 +247,5 @@ def run_math_games():
             print("Please select 1, 2, 3, or q.")
 
 
-# Uncomment below to start the game hub in Google Colab:
-# run_math_games()
+if __name__ == "__main__":
+    run_math_games()

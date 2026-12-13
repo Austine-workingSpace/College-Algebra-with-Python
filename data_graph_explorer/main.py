@@ -209,5 +209,5 @@ def run_data_graph_explorer():
             break
 
 
-# Uncomment below to run interactively in Google Colab:
-# run_data_graph_explorer()
+if __name__ == "__main__":
+    run_data_graph_explorer()

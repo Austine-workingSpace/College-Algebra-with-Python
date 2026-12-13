@@ -190,5 +190,5 @@ q. Quit
             print(f"Error: {err}")
 
 
-# Uncomment below to launch the interactive menu in Colab:
-# run_calculator()
+if __name__ == "__main__":
+    run_calculator()
